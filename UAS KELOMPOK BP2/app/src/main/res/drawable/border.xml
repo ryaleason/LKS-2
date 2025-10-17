@@ -1,0 +1,12 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#AFABABAB" /> <!-- Background warna putih -->
+    <stroke
+        android:width="2dp"
+        android:color="#AFABABAB" /> <!-- Warna dan ketebalan border -->
+    <corners android:radius="8dp" /> <!-- Sudut melengkung -->
+    <padding
+        android:left="4dp"
+        android:top="2dp"
+        android:right="4dp"
+        android:bottom="2dp" /> <!-- Padding minimal agar sesuai dengan ukuran teks -->
+</shape>
